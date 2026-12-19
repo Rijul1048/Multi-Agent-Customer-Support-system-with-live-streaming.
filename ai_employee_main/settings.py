@@ -12,6 +12,7 @@ https://docs.djangoproject.com/en/6.0/ref/settings/
 
 from pathlib import Path
 from dotenv import load_dotenv
+from decouple import config
 import os
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
@@ -107,6 +108,9 @@ AUTH_PASSWORD_VALIDATORS = [
     },
 ]
 
+
+GEMINI_API = config("GEMINI_API")
+GEMINI_MODEL=config("GEMINI_MODEL")
 
 # Internationalization
 # https://docs.djangoproject.com/en/6.0/topics/i18n/
